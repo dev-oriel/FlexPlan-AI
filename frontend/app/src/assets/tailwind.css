@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* If you want to keep using your tailwind.config.js file, 
+   add this line immediately after the import: */
+@config "../../tailwind.config.js";
